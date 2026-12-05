@@ -1,35 +1,35 @@
 # ReGit
 
-Een lichte en eenvoudige Windows desktop-applicatie geschreven in C++ waarmee je de meest gebruikte Git-commando's uitvoert zonder de terminal te openen.
+A lightweight and simple Windows desktop application written in C++ that lets you run the most common Git commands without opening the terminal.
 
-## Functies
+## Features
 
-* **Clone Repository:** Plak een GitHub-link en download het project met één klik.
-* **Snelle Git-acties:** Directe knoppen voor `git status`, `git pull` en `git add .`.
-* **Commit & Push:** Typ je commit-bericht in het tekstvak en upload je wijzigingen direct naar GitHub.
-* **Live Output:** Bekijk de terugkoppeling van Git overzichtelijk in het ingebouwde output-venster.
+* **Clone Repository:** Paste a GitHub URL and download any repository with a single click.
+* **Quick Git Actions:** Dedicated buttons for `git status`, `git pull`, and `git add .`.
+* **Commit & Push:** Type your commit message directly into the text box and push your changes to GitHub.
+* **Live Output:** View real-time Git feedback clearly inside the built-in output window.
 
-## Vereisten
+## Requirements
 
-* **Besturingssysteem:** Windows 10 of 11
-* **Git:** [Git voor Windows](https://git-scm.com) moet geïnstalleerd zijn op je pc.
+* **Operating System:** Windows 10 or 11
+* **Git:** [Git for Windows](https://git-scm.com) must be installed on your system.
 
-## Gebruik
+## Usage
 
-1. Download `ReGit.exe` (of bouw het bestand zelf vanuit de broncode).
-2. Plaats `ReGit.exe` in de projectmap waarin je wilt werken (of start het programma om een nieuwe repository te clonen).
-3. Plak een URL of gebruik de knoppen om je Git-acties uit te voeren.
+1. Download `ReGit.exe` (or build it from source).
+2. Place `ReGit.exe` inside your project folder (or launch it anywhere to clone a new repository).
+3. Paste a repository URL or click the buttons to execute your Git commands.
 
-## Zelf compileren (vanuit broncode)
+## Building from Source
 
-Heb je een C++-compiler zoals MinGW (`g++`) geïnstalleerd? Dan kun je de `.exe` zelf bouwen met het volgende commando:
+If you have a C++ compiler such as MinGW (`g++`) installed, you can compile the `.exe` yourself using the following command:
 
 ```bash
 g++ main.cpp -o ReGit.exe -mwindows
 ```
 
-*(De `-mwindows` vlag zorgt ervoor dat de app opent als een echt Windows-venster zonder zwart terminalvenster op de achtergrond.)*
+*(The `-mwindows` flag ensures the app launches as a native Windows GUI without a console window in the background.)*
 
-## Licentie
+## License
 
-Dit project is open-source en vrij te gebruiken.
+This project is open-source and free to use.
